@@ -15,3 +15,6 @@ https://github.com/getify/You-Dont-Know-JS
 http://stackoverflow.com/questions/37038111/how-to-use-automapper-with-unity-dependancy-injection
 
 http://kangax.github.io/compat-table/es6/
+
+JSHINT
+https://hassantariqblog.wordpress.com/2015/11/05/jshint-file-integration-and-customization-in-visual-studio-vs2013-vs2015/
