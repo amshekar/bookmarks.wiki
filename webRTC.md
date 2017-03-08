@@ -13,3 +13,7 @@ https://www.streamroot.io/
 https://www.letsbrik.co/
 
 https://www.webrtc-experiment.com/RecordRTC/
+
+Webrtc present competitors - https://www.slideshare.net/danjenkins/codeharbour
+
+
