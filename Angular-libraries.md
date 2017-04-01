@@ -4,3 +4,6 @@ http://angular-js.in/angularjs-toaster/
 
 **allows to save data in offilne**
 https://breeze.github.io/doc-main/
+
+OAuth Providers
+https://github.com/sahat/satellizer
