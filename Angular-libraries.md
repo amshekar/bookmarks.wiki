@@ -12,3 +12,6 @@ https://github.com/sahat/satellizer
 **email templates boot strap**
 
 https://github.com/zurb/foundation-emails
+
+**Node mailer**
+https://github.com/nodemailer/nodemailer
