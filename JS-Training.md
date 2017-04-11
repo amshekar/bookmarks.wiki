@@ -33,4 +33,7 @@ http://www.codewars.com/kata/function-composition-1
 **Codeschool Discover Developertools**
 Console API https://developers.google.com/web/tools/chrome-devtools/console/console-reference?utm_source=dcc&utm_medium=redirect&utm_campaign=2016q3
 
+https://developers.google.com/closure/
+pagespeed chrome extension for analysing web performance
+
  
