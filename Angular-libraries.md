@@ -15,3 +15,6 @@ https://github.com/zurb/foundation-emails
 
 **Node mailer**
 https://github.com/nodemailer/nodemailer
+
+**instangram**
+https://hackhands.com/building-instagram-clone-angularjs-satellizer-nodejs-mongodb/
