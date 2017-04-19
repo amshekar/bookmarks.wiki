@@ -18,3 +18,6 @@ https://github.com/nodemailer/nodemailer
 
 **instangram**
 https://hackhands.com/building-instagram-clone-angularjs-satellizer-nodejs-mongodb/
+
+**Functional Javascript Libraries**
+https://github.com/stoeffel/awesome-fp-js#libraries
