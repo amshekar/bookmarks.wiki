@@ -18,3 +18,6 @@ http://kangax.github.io/compat-table/es6/
 
 JSHINT
 https://hassantariqblog.wordpress.com/2015/11/05/jshint-file-integration-and-customization-in-visual-studio-vs2013-vs2015/
+
+paging 
+https://www.pointblankdevelopment.com.au/blog/78/angularjs-aspnet-web-api-2-server-side-sorting-searching-and-paging
