@@ -14,7 +14,7 @@ https://medium.com/@o.kroeger/tensorflow-mnist-and-your-own-handwritten-digits-4
 1. Pi cam
 
 WebIopi
-remote access to raspberry pi from any where in the world
+### remote access to raspberry pi from any where in the world
 https://developer.weaved.com/portal/
-free send sms
+### free send sms
 textbelt.com
