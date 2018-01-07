@@ -6,6 +6,8 @@ https://medium.com/@o.kroeger/tensorflow-mnist-and-your-own-handwritten-digits-4
 
 
 
+
+
 # Home Automation
 ## Electronic Devices
 1. Power Rely
@@ -16,6 +18,8 @@ https://medium.com/@o.kroeger/tensorflow-mnist-and-your-own-handwritten-digits-4
 
 WebIopi
 ### remote access to raspberry pi from any where in the world
+https://www.remot3.it/web/index.html
 https://developer.weaved.com/portal/
+https://github.com/doublebind/raspi
 ### free send sms
 textbelt.com
