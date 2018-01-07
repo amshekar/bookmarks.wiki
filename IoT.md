@@ -12,6 +12,7 @@ https://medium.com/@o.kroeger/tensorflow-mnist-and-your-own-handwritten-digits-4
 1. Power bar
 1. Motion detector
 1. Pi cam
+1. pi cobbler 40pin
 
 WebIopi
 ### remote access to raspberry pi from any where in the world
