@@ -8,7 +8,7 @@ https://medium.com/@o.kroeger/tensorflow-mnist-and-your-own-handwritten-digits-4
 
 
 
-# Home Automation
+# Home Monitoring
 ## Electronic Devices
 1. Power Rely
 1. Power bar
@@ -23,3 +23,5 @@ https://developer.weaved.com/portal/
 https://github.com/doublebind/raspi
 ### free send sms
 textbelt.com
+## Video streaming with pi
+https://github.com/miguelgrinberg/flask-video-streaming
